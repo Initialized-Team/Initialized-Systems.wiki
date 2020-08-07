@@ -20,6 +20,8 @@
    7. Pure Crystal
 * Added Crystal Ore
 
+***
+
 ### Alpha 1.2.0
 * Added Energy Cubes (Cannot hold power yet)
 * Added crafting recipe for Energy Cube (only basic and for level 1)
